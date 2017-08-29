@@ -11,7 +11,7 @@ Vivid can:
 * Enable plugins exactly when you want them enabled
 * Auto-enable plugins
 * Install plugins
-* Upgrading plugins
+* Upgrade plugins
 * Check when plugins are enabled
 * Remove unused plugin data (work in progress)
 
