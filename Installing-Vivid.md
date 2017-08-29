@@ -1,7 +1,7 @@
 ### What dependencies does Vivid require?
 
 The dependencies for Vivid are:
-* Git
+* Git (version 1.8.5 or higher)
 * Vim (version 8 or higher) or Neovim 
 
 
