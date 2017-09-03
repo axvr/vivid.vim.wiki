@@ -18,7 +18,10 @@ git clone https://github.com/axvr/Vivid.vim ~/.vim/pack/vivid/opt/Vivid.vim
 #### Vim (on a DOS based system. e.g. Windows)
 
 ```sh
-
+cd /d %USERPROFILE%
+mkdir vimfiles\pack\vivid\opt
+cd vimfiles\pack\vivid\opt
+git clone https://github.com/axvr/Vivid.vim.git
 ```
 
 #### Neovim (on a UNIX based system. e.g. Linux, macOS)
