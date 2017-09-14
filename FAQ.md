@@ -9,19 +9,19 @@ The main differentiator between Vivid and other [Vim] plugin managers is the foc
 
 Vivid can:
 
+* Install plugins
+* Update plugins
 * Enable plugins exactly when you want them enabled
 * Auto-enable plugins
-* Install plugins
-* Upgrade plugins
-* Check when plugins are enabled
+* Check if a plugin is enabled
+* Auto generates [help tags] for each plugins
 * Remove unused plugin data (work in progress)
-
 
 ### Why use Vivid over other plugin managers?
 
 
 * Extremely quick Vim start-up time (unlike [vundle], [dein])
-* Most extreme focus on lazy loading (unlike any other)
+* Highly focused on lazy loading (unlike any other)
 * Very simple and minimal design (unlike [vundle])
 * Detailed documentation with examples
 * Few dependencies (unlike [vundle], [vim-plug])
@@ -38,3 +38,9 @@ Vivid can:
 [vim-plug]:https://github.com/junegunn/vim-plug
 [vundle]:https://github.com/VundleVim/Vundle.vim
 [dein]:https://github.com/Shougo/dein.vim
+[minpac]:https://github.com/k-takata/minpac
+[pack]:https://github.com/maralla/pack
+[infect]:https://github.com/csexton/infect
+[vim-pck]:https://github.com/nicodebo/vim-pck
+[vim8-pack]:https://github.com/mkarpoff/vim8-pack
+

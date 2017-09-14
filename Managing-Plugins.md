@@ -9,7 +9,7 @@ Vivid will manage any plugins which are defined using one of two methods:
 ## Installing Plugins
 
 
-## Upgrading Plugins
+## Updating Plugins
 
 
 ## Enabling Plugins

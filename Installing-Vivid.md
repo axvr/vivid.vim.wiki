@@ -2,7 +2,7 @@
 
 The dependencies for Vivid are:
 * Git (version 1.8.5 or higher)
-* Vim (version 8 or higher) or Neovim 
+* Vim (version 8 or higher) or Neovim
 
 
 ### How do I install Vivid?
@@ -72,19 +72,19 @@ endif
 
 ```vim
 if has('nvim')
-    if has('win64') || has('win32') || has('win16')
-        " In progress
-    else
-        if !filereadable(expand($HOME . '/.vim/pack/vivid/opt/Vivid.vim/autoload/vivid.vim'))
-            silent !git clone https://github.com/axvr/Vivid.vim.git ~/.vim/pack/vivid/opt/Vivid.vim
-        endif
-    endif
-elseif !has('nvim')
-    if has('win64') || has('win32') || has('win16')
+    if has('win64') || has('win32')
         " In progress
     else
         if !filereadable(expand($HOME . '/.config/nvim/pack/vivid/opt/Vivid.vim/autoload/vivid.vim'))
             silent !git clone https://github.com/axvr/Vivid.vim.git ~/.config/nvim/pack/vivid/opt/Vivid.vim
+        endif
+    endif
+else
+    if has('win64') || has('win32')
+        " In progress
+    else
+        if !filereadable(expand($HOME . '/.vim/pack/vivid/opt/Vivid.vim/autoload/vivid.vim'))
+            silent !git clone https://github.com/axvr/Vivid.vim.git ~/.vim/pack/vivid/opt/Vivid.vim
         endif
     endif
 endif
