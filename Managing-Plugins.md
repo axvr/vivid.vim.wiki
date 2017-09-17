@@ -153,7 +153,7 @@ augroup END
 
 ## Checking Plugin Status
 
-Vivid allows you to write complex scripts in your ``$MYVIMRC``, one of the features it provides is checking whether a plugin is enabled or not. The simple feature opens many possibilities, such as commands are mapped when the plugin is enabled, or a different config and plugins in Neovim than in Vim when using the same configuration file.
+Vivid allows you to write complex scripts in your ``$MYVIMRC``, one of the features it provides is checking whether a plugin is enabled or not. The simple feature opens many possibilities, such as commands are mapped when the plugin is enabled, or a different config and plugins in [Neovim] than in Vim when using the same configuration file.
 
 The function is ``vivid#enabled('plugin-name-here')``, and it takes only one argument, the name of the plugin to check the status of.
 
@@ -183,3 +183,10 @@ set statusline=%#LineNr#%{GitBranch()}   " Git branch name
 ### Fixing Broken Plugins
 
 <!-- TODO -->
+
+<!-- Links -->
+[Vivid]:https://github.com/axvr/Vivid.vim
+[Vim]:http://www.vim.org
+[Neovim]:https://neovim.io
+[Vivid's origins]:https://github.com/axvr/Vivid-Legacy.vim
+[Vundle]:https://github.com/VundleVim/Vundle.vim
