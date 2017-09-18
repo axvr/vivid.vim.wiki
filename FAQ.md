@@ -15,7 +15,6 @@ Vivid can:
 * Auto-enable plugins
 * Check if a plugin is enabled
 * Auto generates [help tags] for each plugins
-* Remove unused plugin data (work in progress)
 
 
 ### Any current major problems?
@@ -66,4 +65,5 @@ These are the planned features for Vivid:
 [infect]:https://github.com/csexton/infect
 [vim-pck]:https://github.com/nicodebo/vim-pck
 [vim8-pack]:https://github.com/mkarpoff/vim8-pack
+[help tags]:http://vimdoc.sourceforge.net/htmldoc/helphelp.html#:helptags
 
