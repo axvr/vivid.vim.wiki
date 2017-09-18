@@ -2,7 +2,7 @@
 
 Vivid is a plugin manager for [Vim], designed to fast, minimal & efficient. Vivid gives the user control and freedom over their plugins, by providing many options for plugin management.
 
-The main differentiator between Vivid and other [Vim] plugin managers is the focus on lazy loading. By default Vivid does not enable any plugins, Vivid encourages the user to define and create the rules, for exactly when plugins should be enabled. These conditions can be as complex or simple as the user wishes them to be. In fact if wanted, there is a command to just enable all of the plugins.
+The main differentiator between Vivid and other [Vim] plugin managers is the focus on lazy loading. By default Vivid does not enable any plugins, Vivid encourages the user to define and create the rules, for exactly when plugins should be enabled. These conditions can be as complex or simple as the user wishes them to be. In fact if wanted, there is a command to just enable all of the plugins to make Vivid behave like Vundle.
 
 
 ### What can Vivid do?
@@ -17,8 +17,15 @@ Vivid can:
 * Auto generates [help tags] for each plugins
 * Remove unused plugin data (work in progress)
 
+
+### Any current major problems?
+
+There is one major problem currently, and that is the lack of Windows support. Windows support is planned, and help would be appreciated (as I don't have any Windows machines to test on).
+
+
 ### Why use Vivid over other plugin managers?
 
+<!-- TODO rewrite this -->
 
 * Extremely quick Vim start-up time (unlike [vundle], [dein])
 * Highly focused on lazy loading (unlike any other)
@@ -29,6 +36,22 @@ Vivid can:
 * Low amount of boiler-plate code to get Vivid working (unlike [vundle])
 * Use either commands or functions (unlike [dein])
 * Automatically manages plugin directories (unlike [vim-pathogen])
+
+
+### Are there any planned features?
+
+These are the planned features for Vivid:
+
+* Remove unused plugins
+* Async update and install of plugins
+* Windows support
+* Local plugin repositories (file://)
+* Freeze plugins to a specific version or commit
+* Update by tags
+* Update from a chosen branch
+* Vim help doc (similar to the Vivid wiki)
+* More verbose processes (can be toggled on or off)
+* Change the directory plugins are installed to
 
 
 
