@@ -82,13 +82,13 @@ Vivid does not need very much boilerplate code to run, see this comparison below
 <table>
 <tr>
 <td>
-[Vivid]
+Vivid
 </td>
 <td>
-[Vundle]
+Vundle
 </td>
 <td>
-[Vim-Plug]
+Vim-Plug
 </td>
 </tr>
 <tr>
