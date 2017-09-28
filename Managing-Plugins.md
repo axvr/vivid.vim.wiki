@@ -251,6 +251,13 @@ set statusline=%#LineNr#%{GitBranch()}   " Git branch name
 
 <!-- TODO -->
 
+
+## Error Messages
+
+Previous error messages from Vivid can be found in the `:messages` window Vim
+provides. Only messages from the current session can be viewed in this window.
+
+
 <!-- Links -->
 [Vivid]:https://github.com/axvr/Vivid.vim
 [Vim]:http://www.vim.org

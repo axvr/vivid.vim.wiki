@@ -24,27 +24,149 @@ There is one major problem currently, and that is the lack of Windows support. W
 
 ### Why use Vivid over other plugin managers?
 
-<!-- TODO rewrite this -->
-
 Vivid is an extremely different type of [Vim] plugin manager, as mentioned
 before Vivid is focused on "lazy loading" and user control.
+
+
+**Speed and size**
 
 Because of the large focus on "lazy loading" and tiny codebase, Vivid has a very
 quick start-up time.
 
+This is a chart comparing the start up times of [Vim] when using different
+plugin managers (Lower is better). The chart was generated using a slightly
+modified version (to add Vivid support) of Junegunn's [vim-startuptime-benchmark](https://github.com/junegunn/vim-startuptime-benchmark)
+
 ![Vim plugin manager startup times compared](https://github.com/axvr/Vivid.vim/raw/master/images/start-up-speed-test-results.jpg)
 
-<!-- TODO extend this -->
+The chart shows the start up time of Vim when using different plugin managers
+(vanilla is stock Vim).  Looking at the Vivid columns, we can see that when
+using lazy loading (the darker column) Vivid can run at somewhere between 2 to 3
+times faster than [Vim-Plug], this is due to the extreme "lazy loading" that
+Vivid is designed to achieve.
 
-* Extremely quick Vim start-up time (unlike [vundle], [dein])
-* Highly focused on lazy loading (unlike any other)
-* Very simple and minimal design (unlike [vundle])
-* Detailed documentation with examples
-* Few dependencies (unlike [vundle], [vim-plug])
-* Encourages user to learn how their plugins work and how they can work together more efficiently and fluidly
-* Low amount of boiler-plate code to get Vivid working (unlike [vundle])
-* Use either commands or functions (unlike [dein])
-* Automatically manages plugin directories (unlike [vim-pathogen])
+The lighter column shows start up time without lazy loading, so for Vivid this
+required some configuration (`call vivid#enable()` or `PluginEnable!`) as it is
+not default behaviour, unlike all of the other plugin managers. Vivid was
+designed for lazy load optimisation, therefore it is about on par with
+[Vundle]'s speed, as they use very similar methods of enabling (all) plugins at
+start up.
+
+
+**Detailed documentation and wiki**
+
+*A vimdoc will be created soon*
+
+Vivid has extremely well documented features with examples to help it's users
+out, to find the solutions to almost any problem they may be having. If a
+solution cannot be found in the wiki, just leave an issue on the [GitHub issue board](https://github.com/axvr/Vivid.vim/issues).
+
+This is especially necessary because of how different it is to traditional
+Vim plugin managers.
+
+* [Vivid Wiki](https://github.com/axvr/Vivid.vim/wiki)
+* [README.md](https://github.com/axvr/Vivid.vim/blob/master/README.md)
+* [Vimdoc (pending)](https://github.com/axvr/Vivid.vim/blob/master/doc/Vivid.txt)
+
+
+**Few dependencies**
+
+Vivid relies on very little other software to run, in fact the only dependencies
+are a recent version of Vim and Git (more info can be found [here](https://github.com/axvr/Vivid.vim/wiki/Installing-Vivid#what-dependencies-does-vivid-require))
+
+**Simple and minimal design**
+
+Vivid does not need very much boilerplate code to run, see this comparison below:
+
+
+<table>
+<tr>
+<td>
+[Vivid]
+</td>
+<td>
+[Vundle]
+</td>
+<td>
+[Vim-Plug]
+</td>
+</tr>
+<tr>
+<td>
+<pre lang="vim">
+packadd Vivid.vim
+Plugin 'romainl/vim-qf'
+Plugin 'rhysd/clever-f'
+Plugin 'tpope/vim-fugitive'
+" Conditions to enable plugins
+" go below here
+</pre>
+</td>
+<td>
+<pre lang="vim">
+filetype off
+set rtp+=~/.vim/bundle/Vundle.vim
+call vundle#begin()
+Plugin 'VundleVim/Vundle.vim'
+Plugin 'romainl/vim-qf'
+Plugin 'rhysd/clever-f'
+Plugin 'tpope/vim-fugitive'
+call vundle#end()
+filetype plugin indent on
+syntax enable
+</pre>
+</td>
+<td>
+<pre lang="vim">
+call plug#begin()
+Plug 'romainl/vim-qf'
+Plug 'rhysd/clever-f'
+Plug 'tpope/vim-fugitive'
+call plug#end()
+</pre>
+</td>
+</tr>
+
+Unlike [Vundle] and [Vim-Plug], [Vivid] does not change your Vim settings, or require
+you to change settings, for example `filetype off` and `filetype plugin indent on`
+in [Vundle] has to be changed by the user, and in [Vim-Plug] it is automatically
+changed, but in [Vivid] those don't even need to be changed.
+
+
+**Uses built in Vim features**
+
+Vivid aims to always be a #vim "do no harm" plugin. This means that it will not
+break core Vim features and it will play nice with other plugins and will always
+respect and never change your Vim settings. 
+
+Vivid latches on top of Vim's built-in package feature and adds "[Vundle] style"
+features to it. It also uses Vim's messages feature (`:messages`) to display
+update and install information to the user.
+
+In fact other plugin managers can be easily used alongside Vivid, if need be.
+
+
+**Automatically manage plugin directories**
+
+Unlike [Pathogen], Vivid will manage your plugin directories for you, so you
+don't have to manually update and install them yourself. Just one of those
+things to make your life easier.
+
+No need for bash scripts ([vim8-pack](https://github.com/mkarpoff/vim8-pack)) 
+or separate programs like [vim-pck](https://github.com/nicodebo/vim-pck), [pack](https://github.com/maralla/pack)
+or [infect](https://github.com/csexton/infect) (which require other dependencies) to manage your plugins,
+Vivid lives inside of your Vim instance, and is written in pure Vimscript.
+
+
+**Encourages users to learn how their plugins work**
+
+Vivid encourages the user to learn how their plugins work and how they can 
+work together more efficiently and fluidly, to improve their Vim workflow and
+efficiency. This will allow optimisation of your Vim environment as you create
+the perfect conditions of a plugin to be used.
+
+It will even make you think about whether you really need all of those plugins
+you have buried somewhere in your `$MYVIMRC` file.
 
 
 ### Are there any planned features?
@@ -63,17 +185,26 @@ These are the planned features for Vivid:
 * Change the directory plugins are installed to
 
 
+### The origin of Vivid
+
+The Vivid project originally started as a fork of [Vundle] which became Vivid,
+now [Vivid-Legacy](https://github.com/axvr/Vivid-Legacy.vim). I later
+realised that a full rewrite was necessary to add such extreme "lazy loading"
+features to the Vundle base. This was why this version of Vivid was created. The
+current version of Vivid has ended up being a fraction of the soze of the
+original Vundle based version (and Vundle), it has also been massively optimised
+and has fixed many of the bugs which [Vundle] had.
+
+Due to [Vundle] being [Vivid]'s "ancestor", Vivid has inherited many of the same
+commands as Vundle originally had. There are a few other things that are Vundle
+like in Vivid which you can find detailed in this wiki.
+
+
 
 [Vim]:http://www.vim.org
 [Vivid]:https://github.com/axvr/Vivid.vim
-[vim-pathogen]:https://github.com/tpope/vim-pathogen
-[vim-plug]:https://github.com/junegunn/vim-plug
-[vundle]:https://github.com/VundleVim/Vundle.vim
-[dein]:https://github.com/Shougo/dein.vim
-[minpac]:https://github.com/k-takata/minpac
-[pack]:https://github.com/maralla/pack
-[infect]:https://github.com/csexton/infect
-[vim-pck]:https://github.com/nicodebo/vim-pck
-[vim8-pack]:https://github.com/mkarpoff/vim8-pack
+[Pathogen]:https://github.com/tpope/vim-pathogen
+[Vim-Plug]:https://github.com/junegunn/vim-plug
+[Vundle]:https://github.com/VundleVim/Vundle.vim
 [help tags]:http://vimdoc.sourceforge.net/htmldoc/helphelp.html#:helptags
 
