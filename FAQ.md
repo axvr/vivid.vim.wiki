@@ -14,7 +14,7 @@ Vivid can:
 * Enable plugins exactly when you want them enabled
 * Auto-enable plugins
 * Check if a plugin is enabled
-* Auto generates [help tags] for each plugins
+* Auto generate [help tags] for each plugins
 
 
 ### Any current major problems?
@@ -25,6 +25,16 @@ There is one major problem currently, and that is the lack of Windows support. W
 ### Why use Vivid over other plugin managers?
 
 <!-- TODO rewrite this -->
+
+Vivid is an extremely different type of [Vim] plugin manager, as mentioned
+before Vivid is focused on "lazy loading" and user control.
+
+Because of the large focus on "lazy loading" and tiny codebase, Vivid has a very
+quick start-up time.
+
+![Vim plugin manager startup times compared](https://github.com/axvr/Vivid.vim/raw/master/images/start-up-speed-test-results.jpg)
+
+<!-- TODO extend this -->
 
 * Extremely quick Vim start-up time (unlike [vundle], [dein])
 * Highly focused on lazy loading (unlike any other)
