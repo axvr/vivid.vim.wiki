@@ -126,6 +126,7 @@ call plug#end()
 </pre>
 </td>
 </tr>
+</table>
 
 Unlike [Vundle] and [Vim-Plug], [Vivid] does not change your Vim settings, or require
 you to change settings, for example `filetype off` and `filetype plugin indent on`
