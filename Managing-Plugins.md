@@ -213,6 +213,7 @@ function! s:enable_git_plugins() abort
     endif
 endfunction
 autocmd! BufReadPre * call s:enable_git_plugins()
+" This could be better optimised
 ```
 
 And another:
