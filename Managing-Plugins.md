@@ -206,6 +206,16 @@ The function:
 ```
 
 This is an example of a possible use case in a vimrc:
+```vim
+function! s:enable_git_plugins() abort
+    if system('git rev-parse --is-inside-work-tree') =~# '\m\C^true'
+        call vivid#enable('vim-fugitive', 'committia', 'vim-gitgutter')
+    endif
+endfunction
+autocmd! BufReadPre * call s:enable_git_plugins()
+```
+
+And another:
 
 ```vim
 augroup clang
