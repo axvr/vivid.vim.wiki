@@ -136,8 +136,8 @@ changed, but in [Vivid] those don't even need to be changed.
 
 **Uses built in Vim features**
 
-Vivid aims to always be a #vim "do no harm" plugin. This means that it will not
-break core Vim features and it will play nice with other plugins and will always
+Vivid aims to always follow [#vim]'s "do no harm" plugin rules. This means that it will not
+break core Vim features, it will play nice with other plugins and will always
 respect and never change your Vim settings. 
 
 Vivid latches on top of Vim's built-in package feature and adds "[Vundle] style"
@@ -208,4 +208,5 @@ like in Vivid which you can find detailed in this wiki.
 [Vim-Plug]:https://github.com/junegunn/vim-plug
 [Vundle]:https://github.com/VundleVim/Vundle.vim
 [help tags]:http://vimdoc.sourceforge.net/htmldoc/helphelp.html#:helptags
+[#vim]:https://www.vi-improved.org/
 
