@@ -96,7 +96,7 @@ Vim-Plug
 <pre lang="vim">
 packadd Vivid.vim
 Plugin 'romainl/vim-qf'
-Plugin 'rhysd/clever-f'
+Plugin 'rhysd/committia.vim'
 Plugin 'tpope/vim-fugitive'
 " Conditions to enable plugins
 " go below here
@@ -109,7 +109,7 @@ set rtp+=~/.vim/bundle/Vundle.vim
 call vundle#begin()
 Plugin 'VundleVim/Vundle.vim'
 Plugin 'romainl/vim-qf'
-Plugin 'rhysd/clever-f'
+Plugin 'rhysd/committia.vim'
 Plugin 'tpope/vim-fugitive'
 call vundle#end()
 filetype plugin indent on
@@ -120,7 +120,7 @@ syntax enable
 <pre lang="vim">
 call plug#begin()
 Plug 'romainl/vim-qf'
-Plug 'rhysd/clever-f'
+Plug 'rhysd/committia.vim'
 Plug 'tpope/vim-fugitive'
 call plug#end()
 </pre>

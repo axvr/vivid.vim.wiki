@@ -36,6 +36,17 @@ git clone https://github.com/axvr/Vivid.vim ~/.config/nvim/pack/vivid/opt/Vivid.
 
 ```
 
+### Is there a way I can install Vivid and plugins in any location on my machine?
+
+You can install Vivid anywhere you wish, but you must add that location to the
+`packpath`.
+
+For example:
+
+* You want to install Vivid and your plugins in `~/.vim/bundle`
+* Vivid **must** be stored in the same location as your plugins
+* Before your `packadd Vivid.vim` line in your `$MYVIMRC`, place `set packpath+=~/.vim/bundle`
+
 ### Is there a way to auto-install Vivid from my `$MYVIMRC`?
 
 Yes, there is. Just place the appropriate version of this code above anything in your `$MYVIMRC` which has anything to do with Vivid.
