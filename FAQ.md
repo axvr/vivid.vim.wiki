@@ -15,11 +15,7 @@ Vivid can:
 * Auto-enable plugins
 * Check if a plugin is enabled
 * Auto generate [help tags] for each plugins
-
-
-### Any current major problems?
-
-There is one major problem currently, and that is the lack of Windows support. Windows support is planned, and help would be appreciated (as I don't have any Windows machines to test on).
+* Change the directory plugins are installed to
 
 
 ### Why use Vivid over other plugin managers?
@@ -176,14 +172,12 @@ These are the planned features for Vivid:
 
 * Remove unused plugins
 * Async update and install of plugins
-* Windows support
 * Local plugin repositories (file://)
 * Freeze plugins to a specific version or commit
 * Update by tags
 * Update from a chosen branch
 * Vim help doc (similar to the Vivid wiki)
 * More verbose processes (can be toggled on or off)
-* Change the directory plugins are installed to
 
 
 ### The origin of Vivid
