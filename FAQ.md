@@ -33,7 +33,7 @@ This is a chart comparing the start up times of [Vim] when using different
 plugin managers (Lower is better). The chart was generated using a slightly
 modified version (to add Vivid support) of Junegunn's [vim-startuptime-benchmark](https://github.com/junegunn/vim-startuptime-benchmark)
 
-![Vim plugin manager startup times compared](https://github.com/axvr/Vivid.vim/raw/master/images/start-up-speed-test-results.jpg)
+![Vim plugin manager startup times compared](https://github.com/axvr/codedump/raw/master/vim/vim-startuptime-benchmark/current.jpg)
 
 The chart shows the start up time of Vim when using different plugin managers
 (vanilla is stock Vim).  Looking at the Vivid columns, we can see that when
