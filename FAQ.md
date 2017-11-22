@@ -1,8 +1,15 @@
 ### What is Vivid?
 
-Vivid is a plugin manager for [Vim], designed to fast, minimal & efficient. Vivid gives the user control and freedom over their plugins, by providing many options for plugin management.
+Vivid is a plugin manager for [Vim], designed to fast, minimal & efficient.
+Vivid gives the user control and freedom over their plugins, by providing many
+options for plugin management.
 
-The main differentiator between Vivid and other [Vim] plugin managers is the focus on lazy loading. By default Vivid does not enable any plugins, Vivid encourages the user to define and create the rules, for exactly when plugins should be enabled. These conditions can be as complex or simple as the user wishes them to be. In fact if wanted, there is a command to just enable all of the plugins to make Vivid behave like Vundle.
+The main differentiator between Vivid and other [Vim] plugin managers is the
+focus on lazy loading. By default Vivid does not enable any plugins, Vivid
+encourages the user to define and create the rules, for exactly when plugins
+should be enabled. These conditions can be as complex or simple as the user
+wishes them to be. In fact if wanted, there is a command to just enable all of
+the plugins to make Vivid behave like Vundle.
 
 
 ### What can Vivid do?
@@ -124,17 +131,17 @@ call plug#end()
 </tr>
 </table>
 
-Unlike [Vundle] and [Vim-Plug], [Vivid] does not change your Vim settings, or require
-you to change settings, for example `filetype off` and `filetype plugin indent on`
-in [Vundle] has to be changed by the user, and in [Vim-Plug] it is automatically
-changed, but in [Vivid] those don't even need to be changed.
+Unlike [Vundle] and [Vim-Plug], [Vivid] does not change your Vim settings, or
+require you to change settings, for example `filetype off` and `filetype plugin
+indent on` in [Vundle] has to be changed by the user, and in [Vim-Plug] it is
+automatically changed, but in [Vivid] those don't even need to be changed.
 
 
 **Uses built in Vim features**
 
-Vivid aims to always follow [#vim]'s "do no harm" plugin rules. This means that it will not
-break core Vim features, it will play nice with other plugins and will always
-respect and never change your Vim settings. 
+Vivid aims to always follow [#vim]'s "do no harm" plugin rules. This means that
+it will not break core Vim features, it will play nice with other plugins and
+will always respect and never change your Vim settings. 
 
 Vivid latches on top of Vim's built-in package feature and adds "[Vundle] style"
 features to it. It also uses Vim's messages feature (`:messages`) to display
@@ -151,14 +158,15 @@ things to make your life easier.
 
 No need for bash scripts ([vim8-pack](https://github.com/mkarpoff/vim8-pack)) 
 or separate programs like [vim-pck](https://github.com/nicodebo/vim-pck), [pack](https://github.com/maralla/pack)
-or [infect](https://github.com/csexton/infect) (which require other dependencies) to manage your plugins,
-Vivid lives inside of your Vim instance, and is written in pure Vimscript.
+or [infect](https://github.com/csexton/infect) (which require other 
+dependencies) to manage your plugins, Vivid lives inside of your Vim instance, 
+and is written in pure Vim script.
 
 
 **Encourages users to learn how their plugins work**
 
-Vivid encourages the user to learn how their plugins work and how they can 
-work together more efficiently and fluidly, to improve their Vim workflow and
+Vivid encourages the user to learn how their plugins work and how they can work
+together more efficiently and fluidly, to improve their Vim workflow and
 efficiency. This will allow optimisation of your Vim environment as you create
 the perfect conditions of a plugin to be used.
 
@@ -186,7 +194,7 @@ The Vivid project originally started as a fork of [Vundle] which became Vivid,
 now [Vivid-Legacy](https://github.com/axvr/Vivid-Legacy.vim). I later
 realised that a full rewrite was necessary to add such extreme "lazy loading"
 features to the Vundle base. This was why this version of Vivid was created. The
-current version of Vivid has ended up being a fraction of the soze of the
+current version of Vivid has ended up being a fraction of the size of the
 original Vundle based version (and Vundle), it has also been massively optimised
 and has fixed many of the bugs which [Vundle] had.
 
