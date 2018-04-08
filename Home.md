@@ -1,5 +1,10 @@
-Welcome to the Vivid.vim wiki!
+Welcome to the online version of the Vivid.vim wiki!
 
-This is the online version of the documentation for Vivid.vim.
+Checkout the sidebar for all of the information you could possibly need on
+Vivid.
+
+This online version differs to the Vim doc in that, the Vim doc focuses on the
+plugin managment aspects of Vivid (similar to the README), while this version
+contains information on the *Vivid Layer Framework* and Vivid extensions.
 
 ![Vivid Updating Plugins](https://github.com/axvr/codedump/raw/master/project-assets/Vivid.vim/vivid-update.png)
