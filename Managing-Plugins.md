@@ -226,7 +226,7 @@ augroup END
 ```
 
 
-## Checking Plugin Status
+## Check Plugin Status
 
 Vivid allows you to write complex scripts in your `$MYVIMRC`, one of the features it provides is checking whether a plugin is enabled or not. The simple feature opens many possibilities, such as commands are mapped when the plugin is enabled, or a different config and plugins in [Neovim] than in Vim when using the same configuration file.
 
