@@ -1,4 +1,4 @@
-## Adding Plugins to Manage
+## Adding Plugins
 
 Vivid will manage any plugins which are defined using the `vivid#add` function, or the `Plugin` command. Vivid provides many options when adding plugins. The commands are based off of the [Vundle] commands (where [Vivid's origins] lie)
 
