@@ -46,7 +46,7 @@ Vivid is an extremely different type of [Vim] plugin manager, as mentioned
 before Vivid is focused on "lazy loading" and user control.
 
 
-**Speed and size**
+#### Speed and size
 
 Because of the large focus on "lazy loading" and tiny codebase, Vivid has a very
 quick start-up time.
@@ -71,7 +71,7 @@ designed for lazy load optimisation, therefore it is about on par with
 start up.
 
 
-**Detailed documentation and wiki**
+#### Detailed documentation and wiki
 
 Because Vivid is so very different in comparison to your typical Vim plugin
 manager, so documentation is of high importance to the project. Every feature
@@ -91,12 +91,12 @@ Vivid's features.
   extensions.
 
 
-**Few dependencies**
+#### Few dependencies
 
 Vivid relies on very little other software to run, in fact the only dependencies
 are a recent version of Vim and Git (more info can be found [here](https://github.com/axvr/Vivid.vim/wiki/Installing-Vivid#what-dependencies-does-vivid-require))
 
-**Simple and minimal design**
+#### Simple and minimal design
 
 Vivid does not need very much boilerplate code to run, see this comparison below:
 
@@ -156,7 +156,7 @@ indent on` in [Vundle] has to be changed by the user, and in [Vim-Plug] it is
 automatically changed, but in [Vivid] those don't even need to be changed.
 
 
-**Uses built in Vim features**
+#### Uses built in Vim features
 
 Vivid aims to always follow [#vim]'s "do no harm" plugin rules. This means that
 it will not break core Vim features, it will play nice with other plugins and
@@ -169,7 +169,7 @@ update and install information to the user.
 In fact other plugin managers can be easily used alongside Vivid, if need be.
 
 
-**Automatically manage plugin directories**
+#### Automatically manage plugin directories
 
 Unlike [Pathogen], Vivid will manage your plugin directories for you, so you
 don't have to manually update and install them yourself. Just one of those
@@ -182,7 +182,7 @@ dependencies) to manage your plugins, Vivid lives inside of your Vim instance,
 and is written in pure Vim script.
 
 
-**Encourages users to learn how their plugins work**
+#### Encourages users to learn how their plugins work
 
 Vivid encourages the user to learn how their plugins work and how they can work
 together more efficiently and fluidly, to improve their Vim workflow and
