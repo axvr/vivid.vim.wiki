@@ -1,5 +1,7 @@
 ### What is Vivid?
 
+<!-- This section is taken from the README -->
+
 **Vivid is a [Vim] plugin manager** built to be minimal, fast and efficient.
 Vivid is designed to allow Vim users to fine tune exactly when their plugins are
 loaded into Vim. The user is encouraged to use the tools provided by Vivid to
@@ -10,24 +12,32 @@ simple as possible.
 default behaviour of Vivid, or add additional features and tools (**WIP**).
 
 **Vivid can be integrated into other plugins**, through the "[*Vivid Layer
-Framework*](https://github.com/axvr/Vivid.vim/wiki/VLF)" (**WIP**). This allows
-the creation of more powerful and faster plugins, with much simpler
-implementation. The *VLF* essentially allows plugins to manage other plugins,
-independent of what plugin manager the user chose to use. This is possible with
-very little overhead because of its sheer speed, and tiny size.
+Framework*]()" (**WIP**). This allows the creation of more powerful and faster
+plugins, with much simpler implementation. The *VLF* essentially allows plugins
+to manage other plugins, independent of what plugin manager the user chose to
+use. This is possible with very little overhead because of its sheer speed, and
+tiny size.
 
 
 ### What can Vivid do?
 
-Vivid can:
+Vivid can do everything you would expect a plugin manager to be capable of
+doing, this includes:
 
-* Install plugins
-* Update plugins
-* Enable plugins exactly when you want them enabled
-* Auto-enable plugins
-* Check if a plugin is enabled
-* Auto generate [help tags] for each plugins
-* Change the directory plugins are installed to
+* Install plugins.
+* Update plugins.
+* Clean up unused plugins.
+* Auto-enable plugins.
+* Auto generate [help tags] for each plugins.
+
+However, Vivid's feature set does not stop there, it can also do these:
+
+* Enable plugins exactly when you want them enabled, through scripting.
+* Allow you to check if a plugin is enabled within your Vim config (even for
+  plugins that don't set a `g:plugin_name_enabled` variable).
+* Optimise Vim start-up time to the extreme.
+* Create more powerful plugins, by utilising the *Vivid-Layer-Framework*.
+* And much more.
 
 
 ### Why use Vivid over other plugin managers?
@@ -63,8 +73,6 @@ start up.
 
 **Detailed documentation and wiki**
 
-*A vimdoc will be created soon*
-
 Vivid has extremely well documented features with examples to help it's users
 out, to find the solutions to almost any problem they may be having. If a
 solution cannot be found in the wiki, just leave an issue on the [GitHub issue board](https://github.com/axvr/Vivid.vim/issues).
@@ -74,7 +82,7 @@ Vim plugin managers.
 
 * [Vivid Wiki](https://github.com/axvr/Vivid.vim/wiki)
 * [README.md](https://github.com/axvr/Vivid.vim/blob/master/README.md)
-* [Vimdoc (pending)](https://github.com/axvr/Vivid.vim/blob/master/doc/Vivid.txt)
+* [Vim doc](https://github.com/axvr/Vivid.vim/blob/master/doc/vivid.txt)
 
 
 **Few dependencies**
