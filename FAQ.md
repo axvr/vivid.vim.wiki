@@ -28,9 +28,9 @@ doing, this includes:
 * Update plugins.
 * Clean up unused plugins.
 * Auto-enable plugins.
-* Auto generate [help tags] for each plugins.
+* Auto generate [help tags] for each plugin.
 
-However, Vivid's feature set does not stop there, it can also do these:
+However, Vivid's feature set does not stop there, as it can also do these:
 
 * Enable plugins exactly when you want them enabled, through scripting.
 * Allow you to check if a plugin is enabled within your Vim config (even for
@@ -73,16 +73,22 @@ start up.
 
 **Detailed documentation and wiki**
 
-Vivid has extremely well documented features with examples to help it's users
-out, to find the solutions to almost any problem they may be having. If a
-solution cannot be found in the wiki, just leave an issue on the [GitHub issue board](https://github.com/axvr/Vivid.vim/issues).
+Because Vivid is so very different in comparison to your typical Vim plugin
+manager, so documentation is of high importance to the project. Every feature
+**must** be documented, and if appropriate examples should also be provided.
 
-This is especially necessary because of how different it is to traditional
-Vim plugin managers.
+Vivid provides 3 places to find help, these are the [Vivid Wiki], the project
+[README] and of course a [Vim doc]. Each of these cover a different scope of
+Vivid's features.
 
-* [Vivid Wiki](https://github.com/axvr/Vivid.vim/wiki)
-* [README.md](https://github.com/axvr/Vivid.vim/blob/master/README.md)
-* [Vim doc](https://github.com/axvr/Vivid.vim/blob/master/doc/vivid.txt)
+* The [README] gives a basic overview of all of Vivid's core features, but
+  focuses on the fundamentals (and getting started) of Vivid plugin management.
+* The [Vim doc] also focuses on Vivid plugin management, and goes more in depth
+  than the project README.
+* The [Vivid Wiki] is the central hub which contains all information related to
+  Vivid, and is by far, the most in depth of all of the documentation sources.
+  The wiki is also the place to find out more about the *VLF* and Vivid
+  extensions.
 
 
 **Few dependencies**
@@ -216,4 +222,7 @@ several of Vundle's commands. There are various other things that are
 [Vundle]:https://github.com/VundleVim/Vundle.vim
 [help tags]:http://vimdoc.sourceforge.net/htmldoc/helphelp.html#:helptags
 [#vim]:https://www.vi-improved.org/
+[Vivid Wiki]:https://github.com/axvr/Vivid.vim/wiki
+[README]:https://github.com/axvr/Vivid.vim/blob/master/README.md
+[Vim doc]:https://github.com/axvr/Vivid.vim/blob/master/doc/vivid.txt
 
