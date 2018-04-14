@@ -84,7 +84,7 @@ Vivid's features.
 * The [README] gives a basic overview of all of Vivid's core features, but
   focuses on the fundamentals (and getting started) of Vivid plugin management.
 * The [Vim doc] also focuses on Vivid plugin management, and goes more in depth
-  than the project README.
+  than the project README (it does not contain info about installation).
 * The [Vivid wiki] is the central hub which contains all information related to
   Vivid, and is by far, the most in depth of all of the documentation sources.
   The wiki is also the place to find out more about the *VLF* and Vivid
@@ -191,6 +191,18 @@ the perfect conditions of a plugin to be used.
 
 It will even make you think about whether you really need all of those plugins
 you have buried somewhere in your `$MYVIMRC` file.
+
+
+### Why are the commands not working?
+
+Because the *Vivid Layer Framework* enables the creation of *Vim Layers*, these
+layers have to be able to work along side any Vim plugin manager. Unfortunately
+this means that command collisions are likely (especially with Vundle). So a
+conscious design decision was made to prevent the overwriting existing commands,
+as this could confuse and inconvenience the user.
+
+Luckily Vivid's commands are just links to functions to improve usability, and
+these functions can be used in place of the commands.
 
 
 ### The origin of Vivid
