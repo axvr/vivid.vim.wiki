@@ -2,7 +2,7 @@
 * [About]()
 * [FAQ](FAQ)
 
-# Plugin Management
+**Plugin Management**
 
 * [Installing Vivid](Installing-Vivid)
     * [Dependencies]()
@@ -18,11 +18,11 @@
     * [Error Messages](Managing-Plugins#error-messages)
 
 
-# Vivid Layer Framework
+**Vivid Layer Framework**
 
 * [*Vivid Layer Framework*]()
 
 
-# Vivid Extensions
+**Vivid Extensions**
 
 * [Vivid Extensions]()
