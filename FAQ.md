@@ -146,7 +146,7 @@ automatically changed, but in [Vivid] those don't even need to be changed.
 
 Vivid aims to always follow [#vim]'s "do no harm" plugin rules. This means that
 it will not break core Vim features, it will play nice with other plugins and
-will always respect and never change your Vim settings. 
+will always respect and never change your Vim settings.
 
 Vivid latches on top of Vim's built-in package feature and adds "[Vundle] style"
 features to it. It also uses Vim's messages feature (`:messages`) to display
@@ -161,10 +161,10 @@ Unlike [Pathogen], Vivid will manage your plugin directories for you, so you
 don't have to manually update and install them yourself. Just one of those
 things to make your life easier.
 
-No need for bash scripts ([vim8-pack](https://github.com/mkarpoff/vim8-pack)) 
+No need for bash scripts ([vim8-pack](https://github.com/mkarpoff/vim8-pack))
 or separate programs like [vim-pck](https://github.com/nicodebo/vim-pck), [pack](https://github.com/maralla/pack)
-or [infect](https://github.com/csexton/infect) (which require other 
-dependencies) to manage your plugins, Vivid lives inside of your Vim instance, 
+or [infect](https://github.com/csexton/infect) (which require other
+dependencies) to manage your plugins, Vivid lives inside of your Vim instance,
 and is written in pure Vim script.
 
 
@@ -179,33 +179,25 @@ It will even make you think about whether you really need all of those plugins
 you have buried somewhere in your `$MYVIMRC` file.
 
 
-### Are there any planned features?
-
-These are the planned features for Vivid:
-
-* Remove unused plugins
-* Async update and install of plugins
-* Local plugin repositories (file://)
-* Freeze plugins to a specific version or commit
-* Update by tags
-* Update from a chosen branch
-* Vim help doc (similar to the Vivid wiki)
-* More verbose processes (can be toggled on or off)
-
-
 ### The origin of Vivid
 
-The Vivid project originally started as a fork of [Vundle] which became Vivid,
-now [Vivid-Legacy](https://github.com/axvr/Vivid-Legacy.vim). I later
-realised that a full rewrite was necessary to add such extreme "lazy loading"
-features to the Vundle base. This was why this version of Vivid was created. The
-current version of Vivid has ended up being a fraction of the size of the
-original Vundle based version (and Vundle), it has also been massively optimised
-and has fixed many of the bugs which [Vundle] had.
+Vivid originally started as a fork of [Vundle] \(which is now known as
+[Vivid-Legacy](https://github.com/axvr/Vivid-Legacy.vim)\). The goal of the
+original Vivid was to continue the development of Vundle (which had stagnated
+since 2014). Vivid also worked towards full backwards compatibility and Vundle
+emulation, while improving the ease of use and cleaning up the ancient codebase.
 
-Due to [Vundle] being [Vivid]'s "ancestor", Vivid has inherited many of the same
-commands as Vundle originally had. There are a few other things that are Vundle
-like in Vivid which you can find detailed in this wiki.
+I soon realised that a full rewrite would be necessary to add the additional
+features I wanted in Vivid, and to remove (what I considered to be) the bloat
+from the Vundle base. The new version of Vivid has ended up being a fraction of
+the size of Vundle, it has also been massively optimised and has fixed many of
+the bugs which Vundle had.
+
+*Vivid's goals have significantly changed since the days of Vivid-Legacy.*
+
+Because Vivid is somewhat a descendent of Vundle, Vivid has ended up inheriting
+several of Vundle's commands. There are various other things that are
+"Vundle-like" in Vivid which you can find detailed in this wiki.
 
 
 
