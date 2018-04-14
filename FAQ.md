@@ -97,7 +97,7 @@ Vivid requires Git and Vim 8+ (or Neovim).
 
 Unlike some Vim plugin managers, Vivid is written in pure Vim script, so no need
 to suffer through hours of pain trying to get the Python (or Ruby) bindings set
-up on Windows.
+up (especially on Windows).
 
 Exact versions of the dependencies required can be found
 [here](https://github.com/axvr/Vivid.vim/wiki/Installing-Vivid#required-dependencies).
@@ -111,13 +111,13 @@ below:
 <table>
 <tr>
 <td>
-[Vivid]
+Vivid
 </td>
 <td>
-[Vundle]
+Vundle
 </td>
 <td>
-[Vim-Plug]
+Vim-Plug
 </td>
 </tr>
 <tr>
@@ -158,10 +158,10 @@ call plug#end()
 </table>
 
 Unlike [Vundle] and [Vim-Plug], [Vivid] does not change your Vim settings, nor
-does it require you to change any settings in your Vim config, for example
-`filetype off` and `filetype plugin indent on` in [Vundle] has to be changed by
-the user, and in [Vim-Plug] it is automatically changed, but for [Vivid] those
-don't even need to be changed.
+does it require you to change any settings in your Vim config. This can be
+clearly seen with the `filetype off` and `filetype plugin indent on` settings.
+For [Vundle] these need to be changed by the user, whereas [Vim-Plug] changes
+them automatically, but [Vivid] doesn't even need these to be modified at all.
 
 
 #### Uses built in Vim features
@@ -177,11 +177,10 @@ update and install information to the user.
 In fact other plugin managers can be easily used alongside Vivid, if need be.
 
 
-#### Better integration with Vim Layers
+#### Best integration with *Vim Layers*
 
-Since *Vim Layers* were made possible by this project and the creation of the
-*Vivid Layer Framework*, it should come as no suprise that Vivid (the core of
-the *VLF*), provides the best support for *Vim layers*.
+Since this project made *Vim Layers* possible, it should come as no supprise
+that Vivid provides the best support and integration for them.
 
 
 #### Automatically manage plugin directories
@@ -253,4 +252,3 @@ several of Vundle's commands. There are various other things that are
 [Vivid wiki]:https://github.com/axvr/Vivid.vim/wiki
 [README]:https://github.com/axvr/Vivid.vim/blob/master/README.md
 [Vim doc]:https://github.com/axvr/Vivid.vim/blob/master/doc/vivid.txt
-
