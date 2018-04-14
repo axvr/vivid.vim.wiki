@@ -42,8 +42,8 @@ However, Vivid's feature set does not stop there, as it can also do these:
 
 ### Why use Vivid over other plugin managers?
 
-Vivid is an extremely different type of [Vim] plugin manager, as mentioned
-before Vivid is focused on "lazy loading" and user control.
+Here are only some of the many reasons to use Vivid over any of the other plugin
+managers currently available for Vim.
 
 
 #### Speed and size
@@ -93,24 +93,31 @@ Vivid's features.
 
 #### Few dependencies
 
-Vivid relies on very little other software to run, in fact the only dependencies
-are a recent version of Vim and Git (more info can be found [here](https://github.com/axvr/Vivid.vim/wiki/Installing-Vivid#what-dependencies-does-vivid-require))
+Vivid requires Git and Vim 8+ (or Neovim).
+
+Unlike some Vim plugin managers, Vivid is written in pure Vim script, so no need
+to suffer through hours of pain trying to get the Python (or Ruby) bindings set
+up on Windows.
+
+Exact versions of the dependencies required can be found
+[here](https://github.com/axvr/Vivid.vim/wiki/Installing-Vivid#required-dependencies).
+
 
 #### Simple and minimal design
 
-Vivid does not need very much boilerplate code to run, see this comparison below:
-
+Vivid requires minimal boilerplate code in order to run, see the comparison
+below:
 
 <table>
 <tr>
 <td>
-Vivid
+[Vivid]
 </td>
 <td>
-Vundle
+[Vundle]
 </td>
 <td>
-Vim-Plug
+[Vim-Plug]
 </td>
 </tr>
 <tr>
@@ -120,7 +127,7 @@ packadd Vivid.vim
 Plugin 'romainl/vim-qf'
 Plugin 'rhysd/committia.vim'
 Plugin 'tpope/vim-fugitive'
-" Conditions to enable plugins
+" Your rules to enable plugins
 " go below here
 </pre>
 </td>
@@ -150,10 +157,11 @@ call plug#end()
 </tr>
 </table>
 
-Unlike [Vundle] and [Vim-Plug], [Vivid] does not change your Vim settings, or
-require you to change settings, for example `filetype off` and `filetype plugin
-indent on` in [Vundle] has to be changed by the user, and in [Vim-Plug] it is
-automatically changed, but in [Vivid] those don't even need to be changed.
+Unlike [Vundle] and [Vim-Plug], [Vivid] does not change your Vim settings, nor
+does it require you to change any settings in your Vim config, for example
+`filetype off` and `filetype plugin indent on` in [Vundle] has to be changed by
+the user, and in [Vim-Plug] it is automatically changed, but for [Vivid] those
+don't even need to be changed.
 
 
 #### Uses built in Vim features
@@ -167,6 +175,13 @@ features to it. It also uses Vim's messages feature (`:messages`) to display
 update and install information to the user.
 
 In fact other plugin managers can be easily used alongside Vivid, if need be.
+
+
+#### Better integration with Vim Layers
+
+Since *Vim Layers* were made possible by this project and the creation of the
+*Vivid Layer Framework*, it should come as no suprise that Vivid (the core of
+the *VLF*), provides the best support for *Vim layers*.
 
 
 #### Automatically manage plugin directories
