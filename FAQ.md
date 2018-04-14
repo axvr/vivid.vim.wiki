@@ -71,13 +71,13 @@ designed for lazy load optimisation, therefore it is about on par with
 start up.
 
 
-#### Detailed documentation and wiki
+#### Detailed documentation
 
 Because Vivid is so very different in comparison to your typical Vim plugin
-manager, so documentation is of high importance to the project. Every feature
+manager, documentation is of high importance to the project. Every feature
 **must** be documented, and if appropriate examples should also be provided.
 
-Vivid provides 3 places to find help, these are the [Vivid Wiki], the project
+Vivid provides 3 places to find help, these are the [Vivid wiki], the project
 [README] and of course a [Vim doc]. Each of these cover a different scope of
 Vivid's features.
 
@@ -85,7 +85,7 @@ Vivid's features.
   focuses on the fundamentals (and getting started) of Vivid plugin management.
 * The [Vim doc] also focuses on Vivid plugin management, and goes more in depth
   than the project README.
-* The [Vivid Wiki] is the central hub which contains all information related to
+* The [Vivid wiki] is the central hub which contains all information related to
   Vivid, and is by far, the most in depth of all of the documentation sources.
   The wiki is also the place to find out more about the *VLF* and Vivid
   extensions.
@@ -197,9 +197,10 @@ you have buried somewhere in your `$MYVIMRC` file.
 
 Vivid originally started as a fork of [Vundle] \(which is now known as
 [Vivid-Legacy](https://github.com/axvr/Vivid-Legacy.vim)\). The goal of the
-original Vivid was to continue the development of Vundle (which had stagnated
-since 2014). Vivid also worked towards full backwards compatibility and Vundle
-emulation, while improving the ease of use and cleaning up the ancient codebase.
+original Vivid was to continue the development of Vundle (which had become
+increasingly stagnant since 2014). Vivid also worked towards full backwards
+compatibility and Vundle emulation, while improving the ease of use and cleaning
+up the ancient codebase.
 
 I soon realised that a full rewrite would be necessary to add the additional
 features I wanted in Vivid, and to remove (what I considered to be) the bloat
@@ -222,7 +223,7 @@ several of Vundle's commands. There are various other things that are
 [Vundle]:https://github.com/VundleVim/Vundle.vim
 [help tags]:http://vimdoc.sourceforge.net/htmldoc/helphelp.html#:helptags
 [#vim]:https://www.vi-improved.org/
-[Vivid Wiki]:https://github.com/axvr/Vivid.vim/wiki
+[Vivid wiki]:https://github.com/axvr/Vivid.vim/wiki
 [README]:https://github.com/axvr/Vivid.vim/blob/master/README.md
 [Vim doc]:https://github.com/axvr/Vivid.vim/blob/master/doc/vivid.txt
 
