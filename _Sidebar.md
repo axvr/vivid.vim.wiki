@@ -1,7 +1,4 @@
-**About Vivid**
-
 * [Home](Home)
-* [About]()
 * [FAQ](FAQ)
 
 **Plugin Management**

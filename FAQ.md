@@ -1,15 +1,20 @@
 ### What is Vivid?
 
-Vivid is a plugin manager for [Vim], designed to fast, minimal & efficient.
-Vivid gives the user control and freedom over their plugins, by providing many
-options for plugin management.
+**Vivid is a [Vim] plugin manager** built to be minimal, fast and efficient.
+Vivid is designed to allow Vim users to fine tune exactly when their plugins are
+loaded into Vim. The user is encouraged to use the tools provided by Vivid to
+define custom rules for managing their plugins, whilst keeping the process as
+simple as possible.
 
-The main differentiator between Vivid and other [Vim] plugin managers is the
-focus on lazy loading. By default Vivid does not enable any plugins, Vivid
-encourages the user to define and create the rules, for exactly when plugins
-should be enabled. These conditions can be as complex or simple as the user
-wishes them to be. In fact if wanted, there is a command to just enable all of
-the plugins to make Vivid behave like Vundle.
+**Designed to be extensible**, additional plugins can be added to change the
+default behaviour of Vivid, or add additional features and tools (**WIP**).
+
+**Vivid can be integrated into other plugins**, through the "[*Vivid Layer
+Framework*](https://github.com/axvr/Vivid.vim/wiki/VLF)" (**WIP**). This allows
+the creation of more powerful and faster plugins, with much simpler
+implementation. The *VLF* essentially allows plugins to manage other plugins,
+independent of what plugin manager the user chose to use. This is possible with
+very little overhead because of its sheer speed, and tiny size.
 
 
 ### What can Vivid do?
