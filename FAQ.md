@@ -100,7 +100,7 @@ to suffer through hours of pain trying to get the Python (or Ruby) bindings set
 up (especially on Windows).
 
 Exact versions of the dependencies required can be found
-[here](https://github.com/axvr/Vivid.vim/wiki/Installing-Vivid#required-dependencies).
+[here](Installing-Vivid#required-dependencies).
 
 
 #### Simple and minimal design
@@ -177,9 +177,9 @@ update and install information to the user.
 In fact other plugin managers can be easily used alongside Vivid, if need be.
 
 
-#### Best integration with *Vim Layers*
+#### Best integration with *Vim layers*
 
-Since this project made *Vim Layers* possible, it should come as no supprise
+Since this project made *Vim layers* possible, it should come as no surprise
 that Vivid provides the best support and integration for them.
 
 
@@ -209,7 +209,7 @@ you have buried somewhere in your `$MYVIMRC` file.
 
 ### Why are the commands not working?
 
-Because the *Vivid Layer Framework* enables the creation of *Vim Layers*, these
+Because the *Vivid Layer Framework* enables the creation of *Vim layers*, these
 layers have to be able to work along side any Vim plugin manager. Unfortunately
 this means that command collisions are likely (especially with Vundle). So a
 conscious design decision was made to prevent the overwriting existing commands,

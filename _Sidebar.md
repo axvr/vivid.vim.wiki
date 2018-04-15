@@ -4,7 +4,7 @@
 **Plugin Management**
 
 * [Installing Vivid](Installing-Vivid)
-    * [Dependencies]()
+    * [Dependencies](Installing-Vivid#required-dependencies)
     * [How to install Vivid]()
     * [Auto-installing Vivid]()
 * [Managing Plugins](Managing-Plugins)
