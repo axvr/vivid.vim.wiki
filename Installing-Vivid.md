@@ -14,7 +14,7 @@ This is quite easily done by running the following command.
 git clone https://github.com/axvr/Vivid.vim ~/.vim/pack/vivid/opt/Vivid.vim
 ```
 
-**NOTE:** For Neovim, just modify the install path appropriately.
+For Neovim, you will need to modify the install path appropriately.
 
 **NOTE:** For Microsoft Windows you may have to modify the `packpath` option so
 that Vim can find Vivid. See `:h 'packpath'` and the [next
@@ -27,10 +27,9 @@ Vivid can be installed anywhere you wish, but you must add that location to the
 `packpath` option in Vim (see `:h 'packpath`). Just bear in mind that Vivid will
 also install plugins to the same location.
 
-For example:
-* You want to install Vivid and your plugins in `~/.vim/bundle`
-* Before your `packadd Vivid.vim` line in your Vim config, place
-  `set packpath+=~/.vim/bundle`
+For example, if you wanted to install Vivid and your plugins to `~/.vim/bundle`.
+You would need to place `set packpath+=~/.vim/bundle` before the `packadd
+Vivid.vim` command in your Vim config.
 
 
 ### Auto-installing Vivid
