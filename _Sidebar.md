@@ -5,8 +5,8 @@
 
 * [Installing Vivid](Installing-Vivid)
     * [Dependencies](Installing-Vivid#required-dependencies)
-    * [How to install Vivid]()
-    * [Auto-installing Vivid]()
+    * [How to install Vivid](Installing-Vivid#how-to-install-vivid)
+    * [Auto-installing Vivid](Installing-Vivid#auto-installing-vivid)
 * [Managing Plugins](Managing-Plugins)
     * [Adding Plugins](Managing-Plugins#adding-plugins)
     * [Installing Plugins](Managing-Plugins#installing-plugins)

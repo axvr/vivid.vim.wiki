@@ -189,7 +189,7 @@ Unlike plugin managers such as [Pathogen] and the stock Vim packages feature,
 Vivid will automatically manage your plugins for you. This means that you don't
 have to manually update and install them yourself!
 
-There is no need for or separate programs (like
+There is no need for or separate programs (such as
 [pack](https://github.com/maralla/pack),
 [vim-pck](https://github.com/nicodebo/vim-pck),
 [vim8-pack](https://github.com/mkarpoff/vim8-pack) or
