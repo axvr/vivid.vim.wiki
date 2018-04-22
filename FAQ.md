@@ -48,8 +48,10 @@ managers currently available for Vim.
 
 #### Speed and size
 
-Because of the large focus on "lazy loading" and tiny codebase, Vivid has a very
-quick start-up time.
+<!-- TODO redo this section and fix the start-up time speed test code -->
+
+Vivid has a heavy focus on "lazy loading", speed and simplicity. Because of this
+Vivid has an extremely quick start-up time.
 
 This is a chart comparing the start up times of [Vim] when using different
 plugin managers (Lower is better). The chart was generated using a slightly
@@ -64,7 +66,7 @@ times faster than [Vim-Plug], this is due to the extreme "lazy loading" that
 Vivid is designed to achieve.
 
 The lighter column shows start up time without lazy loading, so for Vivid this
-required some configuration (`call vivid#enable()` or `PluginEnable!`) as it is
+required some configuration (`call vivid#enable()` or `PluginEnable`) as it is
 not default behaviour, unlike all of the other plugin managers. Vivid was
 designed for lazy load optimisation, therefore it is about on par with
 [Vundle]'s speed, as they use very similar methods of enabling (all) plugins at
@@ -166,15 +168,13 @@ them automatically, but [Vivid] doesn't even need these to be modified at all.
 
 #### Uses built in Vim features
 
-Vivid aims to always follow [#vim]'s "do no harm" plugin rules. This means that
-it will not break core Vim features, it will play nice with other plugins and
-will always respect and never change your Vim settings.
+Vivid aims to always follow [#vim]'s "do no harm plugin" rules. This means that
+it will never break (or replace) core Vim features, it will play nice with other
+plugins and will always respect and never change your Vim settings.
 
-Vivid latches on top of Vim's built-in package feature and adds "[Vundle] style"
-features to it. It also uses Vim's messages feature (`:messages`) to display
-update and install information to the user.
-
-In fact other plugin managers can be easily used alongside Vivid, if need be.
+Vivid latches on top of Vim's built-in package feature and adds "[Vundle]-like"
+features to it (as well as many of it's own features). It even uses Vim's
+`:messages` feature to display update and install information to the user.
 
 
 #### Best integration with *Vim layers*
@@ -185,26 +185,25 @@ that Vivid provides the best support and integration for them.
 
 #### Automatically manage plugin directories
 
-Unlike [Pathogen], Vivid will manage your plugin directories for you, so you
-don't have to manually update and install them yourself. Just one of those
-things to make your life easier.
+Unlike plugin managers such as [Pathogen] and the stock Vim packages feature,
+Vivid will automatically manage your plugins for you. This means that you don't
+have to manually update and install them yourself!
 
-No need for bash scripts ([vim8-pack](https://github.com/mkarpoff/vim8-pack))
-or separate programs like [vim-pck](https://github.com/nicodebo/vim-pck), [pack](https://github.com/maralla/pack)
-or [infect](https://github.com/csexton/infect) (which require other
-dependencies) to manage your plugins, Vivid lives inside of your Vim instance,
-and is written in pure Vim script.
+There is no need for or separate programs (like
+[pack](https://github.com/maralla/pack),
+[vim-pck](https://github.com/nicodebo/vim-pck),
+[vim8-pack](https://github.com/mkarpoff/vim8-pack) or
+[infect](https://github.com/csexton/infect) which all require additional
+dependencies) to manage your plugins. Instead, Vivid lives inside of your Vim
+instance, and is written in pure Vim script.
 
 
 #### Encourages users to learn how their plugins work
 
-Vivid encourages the user to learn how their plugins work and how they can work
-together more efficiently and fluidly, to improve their Vim workflow and
-efficiency. This will allow optimisation of your Vim environment as you create
-the perfect conditions of a plugin to be used.
-
-It will even make you think about whether you really need all of those plugins
-you have buried somewhere in your `$MYVIMRC` file.
+Vivid will encourage you the user to learn how your plugins actually work, and
+how to make them work together much more efficiently and consistently. This can
+allow you to significantly improve your workflow, and optimise your Vim
+configuration.
 
 
 ### Why are the commands not working?
