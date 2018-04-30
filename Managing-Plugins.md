@@ -1,37 +1,58 @@
+<!-- TODO: Need an introduction -->
+<!--
+Mention:
+* Commands are for usability (wrappers around the functions)
+* Really simple to use Vivid
+* Like other plugin managers
+* Similarity with Vundle and same commands
+* If commands don't work see the FAQ
+-->
+
+
 ### Adding Plugins
 
-Vivid will manage any plugins which are defined using the `vivid#add` function,
-or the `Plugin` command. Vivid provides many options when adding plugins. The
-commands are based off of the [Vundle] commands (where [Vivid's origins] lie)
+In order for Vivid to know which plugins to manage, you will need to "add" them.
+Adding plugins is a simple process, and can be easily done through the `Plugin`
+command or the `vivid#add` function. Both the command and the function work in
+mostly the same way.
 
-Using the function:
+Vivid heavily relies upon [Git](https://git-scm.com), this allows Vivid to fetch
+plugins from many different sources, even your own filesystem.
 
-```vim
-packadd Vivid.vim  " Required
+A shorthand method of adding plugins from [GitHub](https://github.com) is built
+into Vivid. This allows the URLs of plugins to be shortened from
+`https://github.com/tpope/vim-fugitive` to `tpope/vim-fugitive`.
 
-" Examples of adding plugins to Vivid (using the function)
-call vivid#add('tpope/vim-fugitive')            " Simple adding from GitHub (same as Vundle and Vim-Plug)
-call vivid#add('https://github.com/tpope/vim-fugitive') " Using full remote address to plugin
-call vivid#add('tpope/vim-fugitive', { 'enabled': 1, }) " Add and enable plugin by default
-call vivid#add('tpope/vim-fugitive', {          " Other options to provide to Vivid
-        \ 'name': 'fugitive.vim',               " Set the name to refer to the plugin by
-        \ 'enabled': 1,                         " Auto-enable plugin, can be set to 1 or 0, the default is 0
-        \ })
-```
 
-Using the command:
+##### The `Plugin` Command
 
 ```vim
-packadd Vivid.vim  " Required
-" Examples of adding plugins to Vivid (using the command)
-Plugin 'tpope/vim-fugitive'                     " Simple adding from GitHub (same as Vundle and Vim-Plug)
+packadd Vivid.vim  " Required (this enables Vivid)
+
+Plugin 'tpope/vim-fugitive'                     " Simple adding from GitHub
 Plugin 'https://github.com/tpope/vim-fugitive'  " Using full remote address to plugin
 Plugin 'tpope/vim-fugitive', { 'enabled': 1, }  " Add and enable plugin by default
 Plugin 'tpope/vim-fugitive', {                  " Other options to provide to Vivid
-        \ 'name': 'fugitive.vim',               " Set the name to refer to the plugin by
-        \ 'enabled': 1,                         " Auto-enable plugin, can be set to 1 or 0, the default is 0
+        \ 'name': 'fugitive.vim',
+        \ 'enabled': 1,
         \ }
 ```
+
+
+##### The `vivid#add` Function
+
+```vim
+packadd Vivid.vim  " Required (this enables Vivid)
+
+call vivid#add('tpope/vim-fugitive')                    " Simple adding from GitHub
+call vivid#add('https://github.com/tpope/vim-fugitive') " Using full remote address to plugin
+call vivid#add('tpope/vim-fugitive', { 'enabled': 1, }) " Add and enable plugin by default
+call vivid#add('tpope/vim-fugitive', {                  " Other options to provide to Vivid
+        \ 'name': 'fugitive.vim',
+        \ 'enabled': 1,
+        \ })
+```
+
 
 #### Plugin Naming
 
@@ -77,36 +98,8 @@ call vivid#add('https://github.com/wellle/targets.vim.git', {
         \ })
 ```
 
-<!-- TODO replace this with a new path option
-#### Relative Plugin Install Path
+<!-- TODO: options & using local plugins, file:// ssh, etc -->
 
-Plugins are all installed in the `$HOME/.vim/pack/vivid/opt/` directory (on UNIX
-based systems). Within this directory relative paths can be created to store
-plugins in, for example if you wanted to store all C++ related plugins in the
-same directory (`$HOME/.vim/pack/vivid/opt/cpp/...`) or all plugins by the same
-author in one directory (`$HOME/.vim/pack/vivid/opt/tpope/...`), or even to
-avoid plugin naming collisions.
-
-The `path` option is provided for this exact purpose. Below are examples of the
-`path` option in use.
-
-```vim
-" Using commands
-Plugin 'tpope/vim-fugitive', { 'path': 'tpope/fugitive', 'name': 'Fugitive', }
-Plugin 'rhysd/clever-f.vim', { 'path': 'vim-enhancements/clever-f', }
-Plugin 'https://github.com/wellle/targets.vim.git', {
-        \ 'path': 'vim-enhancements/targets',
-        \ }
-
-" Using functions
-call vivid#add('tpope/vim-fugitive', { 'path': 'tpope/fugitive', 'name': 'Fugitive', })
-call vivid#add('rhysd/clever-f.vim', {
-        \ 'path': 'vim-enhancements/clever-f', })
-call vivid#add('https://github.com/wellle/targets.vim.git', {
-        \ 'name': 'Targets', 'path': 'vim-enhancements/targets',
-        \ })
-```
--->
 
 #### Auto-enable Plugins
 
@@ -290,6 +283,10 @@ set statusline=%#LineNr#%{GitBranch()}   " Git branch name
 *This feature is a work in progress*
 
 #### Fixing Broken Plugins
+
+<!-- Sometimes a plugin may break, sometimes due user modding of code or a -->
+<!-- broken Git history. To fix this problem see the plugin cleaning section -->
+<!-- of this document. -->
 
 *Work in progress*
 
