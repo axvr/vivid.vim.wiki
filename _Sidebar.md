@@ -1,6 +1,7 @@
 * [Home](Home)
 * [FAQ](FAQ)
 
+
 **Plugin Management**
 
 * [Installing Vivid](Installing-Vivid)
