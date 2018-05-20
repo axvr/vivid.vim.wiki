@@ -90,14 +90,13 @@ the first one.
 
 ### Installing Plugins
 
-Vivid has a built in plugin install feature so you don't need to manually clone
-the plugins, and create git submodules for them.
+Vivid can either install plugins "on demand" or "when needed". The "on demand"
+method is when the user invokes the install command (or function).
+Alternatively, Vivid can install plugins "when needed", which essentially means
+that the plugin will auto-install when enabled.
 
-Vivid can install plugins using one of the 3 method: commands, functions, or
-when needed.
 
-The command method can have plugins specified, if plugins are not specified it
-will install all plugins.
+#### The `PluginInstall` Command
 
 ```vim
 " To install the vim-fugitive and committia plugins
@@ -107,8 +106,8 @@ will install all plugins.
 :PluginInstall
 ```
 
-The function method can also have plugins specified, and again if plugins are
-not specified, it will install all plugins which were added for Vivid to manage.
+
+#### The `vivid#install` Function
 
 ```vim
 " To install the vim-fugitive and committia plugins
@@ -118,20 +117,14 @@ not specified, it will install all plugins which were added for Vivid to manage.
 :call vivid#install()
 ```
 
-The final method of installing plugins is by enabling them, if the plugin cannot
-be found Vivid will automatically install it.
-
-```vim
-:PluginEnable vim-fugitive committia.vim
-```
-
 
 ### Updating Plugins
 
-Vivid is capable of updating your plugins. It can update them all or only update
-specific specified plugins.
+Who would have guessed it? Vivid can also update your plugins! This can be done
+quite simply by using either the command or the function provided.
 
-Command method:
+
+#### The `PluginUpdate` Command
 
 ```vim
 " Update specified plugins: vim-fugitive and committia
@@ -141,7 +134,8 @@ Command method:
 :PluginUpdate
 ```
 
-Function method:
+
+#### The `vivid#update` Function
 
 ```vim
 " Update specified plugins: vim-fugitive and committia
