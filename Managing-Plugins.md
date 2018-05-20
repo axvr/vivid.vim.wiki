@@ -66,6 +66,11 @@ default behaviour for that particular plugin. These options are:
 * `'enabled'`: Accepts a boolean value (default: `0`), which will determine if
   the plugin should be enabled by default.
   E.g. `Plugin 'tpope/vim-fugitive', { 'enabled': 1 }`
+* `'command'`: Accepts a list of strings or just a string. This allows the user
+  to define commands which will enable that plugin. 
+  When the command is executed, the plugin will be enabled and then the correct
+  action of that command will be carried out.
+  E.g. `Plugin 'mbbill/undotree', { 'command': [ 'UndotreeToggle', 'UndotreeShow', 'UndotreeHide', 'UndotreeFocus' ] }`
 
 More options will be added in the future, but not many, as Vivid is designed to
 be simple.
@@ -94,7 +99,7 @@ the first one.
 
 Vivid can either install plugins "on demand" or "when needed". The "on demand"
 method is when the user invokes the install command (or function).
-Alternatively, Vivid can install plugins "when needed", which essentially means
+Alternatively, Vivid will install plugins "when needed", which essentially means
 that the plugin will auto-install when enabled.
 
 
@@ -123,8 +128,8 @@ that the plugin will auto-install when enabled.
 
 ### Updating Plugins
 
-Who would have guessed it? Vivid can also update your plugins! This can be done
-quite simply by using either the command or the function provided.
+Who would have guessed it? Vivid can also update your plugins! This can be
+easily achieved by using either the command or the function provided.
 
 
 #### The `PluginUpdate` Command
@@ -153,14 +158,20 @@ quite simply by using either the command or the function provided.
 
 ### Enabling Plugins
 
-The biggest feature of Vivid is the "lazy loading" controls it provides, which
-surprisingly is not that many.
+One of Vivid's main selling points is its focus on "lazy loading". This means
+that there would have to be some way of enabling the plugins.
 
 As you may already know, by default Vivid loads no plugins, and encourages the
-user to write their own custom rules for when plugins should be enabled. Vivid
-provides a simple command and function which can be used to create these rules.
+user to write their own rules for when to enable plugins. Vivid provides simple
+tools to help create these rules.
 
-The command:
+These tools are:
+* The `PluginEnable` command and `vivid#enable` function,
+* The `vivid#enabled` function,
+* The `command` option (provided when adding plugins).
+
+
+#### The `PluginEnable` Command
 
 ```vim
 " Enable specified plugins: vim-fugitive and committia
@@ -170,15 +181,25 @@ The command:
 :PluginEnable
 ```
 
-The function:
+#### The `vivid#enable` Function
 
 ```vim
 " Enable specified plugins: vim-fugitive and committia
 :call vivid#enable('vim-fugitive', 'committia.vim')
 
-" Enable all plugins (Vundle like behaviour)
+" Enable all plugins
 :call vivid#enable()
 ```
+
+#### The `vivid#enabled` Function
+
+See [this section](#check-plugin-status).
+
+#### The `command` Option
+
+See [this section](#plugin-options)
+
+#### Examples
 
 This is an example of a possible use case in a vimrc:
 ```vim
@@ -194,13 +215,10 @@ autocmd! BufReadPre * call s:enable_git_plugins()
 And another:
 
 ```vim
-augroup clang
-    autocmd!
-    " Automatically enable clang specific plugins when in a clang file
-    autocmd FileType c,h,cpp,hpp,cc,objc call vivid#enable('vim-clang-format', 'vim-cpp-enhanced-highlight')
-augroup END
+autocmd! FileType c,h,cpp,hpp,cc,objc call vivid#enable('vim-clang-format', 'vim-cpp-enhanced-highlight')
 ```
 
+---
 
 ### Check Plugin Status
 
@@ -238,7 +256,7 @@ set statusline=%#LineNr#%{GitBranch()}   " Git branch name
 
 ### Cleaning Plugins
 
-*This feature is a work in progress*
+<!-- TODO -->
 
 #### Fixing Broken Plugins
 
@@ -246,15 +264,11 @@ set statusline=%#LineNr#%{GitBranch()}   " Git branch name
 <!-- broken Git history. To fix this problem see the plugin cleaning section -->
 <!-- of this document. -->
 
-*Work in progress*
-
-<!-- TODO -->
-
 
 ### Error Messages
 
-Previous error messages from Vivid can be found in the `:messages` window Vim
-provides. Only messages from the current session can be viewed in this window.
+Vivid uses the `:messages` window to store logs and error messages, however only
+messages from the current session can be viewed from it.
 
 
 <!-- Links -->
