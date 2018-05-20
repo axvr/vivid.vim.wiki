@@ -60,20 +60,43 @@ call vivid#add('tpope/vim-fugitive', {                  " Other options to provi
 
 When you are adding a plugin to Vivid, options can be provided to override the
 default behaviour for that particular plugin. These options are:
+* `'name'`
+* `'enabled'`
+* `'command'`
 
-* `'name'`: Accepts a string, this allows the overriding to the default plugin
-  name. E.g. `Plugin 'tpope/vim-fugitive', { 'name': 'fugitive' }`
-* `'enabled'`: Accepts a boolean value (default: `0`), which will determine if
-  the plugin should be enabled by default.
-  E.g. `Plugin 'tpope/vim-fugitive', { 'enabled': 1 }`
-* `'command'`: Accepts a list of strings or just a string. This allows the user
-  to define commands which will enable that plugin. 
-  When the command is executed, the plugin will be enabled and then the correct
-  action of that command will be carried out.
-  E.g. `Plugin 'mbbill/undotree', { 'command': [ 'UndotreeToggle', 'UndotreeShow', 'UndotreeHide', 'UndotreeFocus' ] }`
+##### The `'name'` Option
 
-More options will be added in the future, but not many, as Vivid is designed to
-be simple.
+`'name'` allows the user to override the [default name](#default-plugin-naming)
+a plugin is assigned. This option accepts a string.
+
+```vim
+Plugin 'tpope/vim-fugitive', { 'name': 'fugitive' }
+```
+
+##### The `'enabled'` Option
+
+This option makes it possible to set whether the plugin is enabled or disabled
+by disabled. It accepts a boolean (`0` or `1`) value, and the default is `0`.
+
+```vim
+Plugin 'tpope/vim-fugitive', { 'enabled': 1 }
+```
+
+##### The `'command'` Option
+
+This option allows the user to easily define specific commands which will enable
+a plugin. This is very useful when there is a specific command that a plugin
+uses, and you would like the plugin to only be enabled when that command is run.
+
+This option accepts either a string or a list of strings.
+
+```vim
+Plugin 'mbbill/undotree', { 'command': [ 'UndotreeToggle', 'UndotreeShow', 'UndotreeFocus' ] }
+```
+
+In the above example running any of `UndotreeToggle`, `UndotreeShow` or
+`UndotreeFocus`, will enable the `mbbill/undotree` plugin then will execute the
+command again, so that the undo tree is displayed.
 
 
 #### Default Plugin Naming
@@ -88,7 +111,8 @@ Plugin 'https://github.com/wellle/targets.vim.git'  " Name would be: targets.vim
 ```
 
 **NOTE**: Plugins cannot have the same name, if they do Vivid will only accept
-the first one.
+the first one. To resolve this issue, you will have to make use of the [`'name'`
+option](#the-name-option).
 
 
 <!-- TODO: using local plugins, file:// ssh, etc -->
@@ -193,11 +217,11 @@ These tools are:
 
 ##### The `vivid#enabled` Function
 
-See [this section](#check-plugin-status).
+Refer to [this section](#check-plugin-status).
 
-##### The `command` Option
+##### The Plugin Adding `command` Option
 
-See [this section](#plugin-options)
+Refer to [this section](#the-command-option).
 
 #### Examples
 
