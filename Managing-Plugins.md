@@ -9,6 +9,7 @@ Mention:
 * If commands don't work see the FAQ
 -->
 
+---
 
 ### Adding Plugins
 
@@ -87,6 +88,7 @@ the first one.
 
 <!-- TODO: using local plugins, file:// ssh, etc -->
 
+---
 
 ### Installing Plugins
 
@@ -117,6 +119,7 @@ that the plugin will auto-install when enabled.
 :call vivid#install()
 ```
 
+---
 
 ### Updating Plugins
 
@@ -144,6 +147,8 @@ quite simply by using either the command or the function provided.
 " Update all plugins
 :call vivid#update()
 ```
+
+---
 
 
 ### Enabling Plugins
