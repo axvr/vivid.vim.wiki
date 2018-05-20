@@ -103,7 +103,7 @@ Alternatively, Vivid will install plugins "when needed", which essentially means
 that the plugin will auto-install when enabled.
 
 
-#### The `PluginInstall` Command
+##### The `PluginInstall` Command
 
 ```vim
 " To install the vim-fugitive and committia plugins
@@ -114,7 +114,7 @@ that the plugin will auto-install when enabled.
 ```
 
 
-#### The `vivid#install` Function
+##### The `vivid#install` Function
 
 ```vim
 " To install the vim-fugitive and committia plugins
@@ -132,7 +132,7 @@ Who would have guessed it? Vivid can also update your plugins! This can be
 easily achieved by using either the command or the function provided.
 
 
-#### The `PluginUpdate` Command
+##### The `PluginUpdate` Command
 
 ```vim
 " Update specified plugins: vim-fugitive and committia
@@ -143,7 +143,7 @@ easily achieved by using either the command or the function provided.
 ```
 
 
-#### The `vivid#update` Function
+##### The `vivid#update` Function
 
 ```vim
 " Update specified plugins: vim-fugitive and committia
@@ -171,7 +171,7 @@ These tools are:
 * The `command` option (provided when adding plugins).
 
 
-#### The `PluginEnable` Command
+##### The `PluginEnable` Command
 
 ```vim
 " Enable specified plugins: vim-fugitive and committia
@@ -181,7 +181,7 @@ These tools are:
 :PluginEnable
 ```
 
-#### The `vivid#enable` Function
+##### The `vivid#enable` Function
 
 ```vim
 " Enable specified plugins: vim-fugitive and committia
@@ -191,11 +191,11 @@ These tools are:
 :call vivid#enable()
 ```
 
-#### The `vivid#enabled` Function
+##### The `vivid#enabled` Function
 
 See [this section](#check-plugin-status).
 
-#### The `command` Option
+##### The `command` Option
 
 See [this section](#plugin-options)
 
