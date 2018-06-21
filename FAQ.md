@@ -8,7 +8,7 @@ loaded into Vim. The user is encouraged to use the tools provided by Vivid to
 define custom rules for managing their plugins, whilst keeping the process as
 simple as possible.
 
-**Designed to be extensible**, additional plugins can be added to change the
+**Designed to be [extensible]()**, additional plugins can be added to change the
 default behaviour of Vivid, or add additional features and tools (**WIP**).
 
 **Vivid can be integrated into other plugins**, through the "[*Vivid Layer

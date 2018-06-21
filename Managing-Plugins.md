@@ -1,16 +1,3 @@
-<!--
-TODO: Add an introduction
-
-Mention:
-* Commands are for usability (wrappers around the functions)
-* Really simple to use Vivid
-* Like other plugin managers
-* Similarity with Vundle and same commands
-* If commands don't work see the FAQ
--->
-
----
-
 ### Adding Plugins
 
 In order for Vivid to know which plugins to manage, you will need to "add" them.
@@ -91,7 +78,7 @@ uses, and you would like the plugin to only be enabled when that command is run.
 This option accepts either a string or a list of strings.
 
 ```vim
-Plugin 'mbbill/undotree', { 'command': [ 'UndotreeToggle', 'UndotreeShow', 'UndotreeFocus' ] }
+Plugin 'mbbill/undotree', { 'command': ['UndotreeToggle', 'UndotreeShow'] }
 ```
 
 In the above example running any of `UndotreeToggle`, `UndotreeShow` or
@@ -192,7 +179,7 @@ tools to help create these rules.
 These tools are:
 * The `PluginEnable` command and `vivid#enable` function,
 * The `vivid#enabled` function,
-* The `command` option (provided when adding plugins).
+* The `'command'` option (provided when adding plugins).
 
 
 ##### The `PluginEnable` Command
@@ -226,6 +213,7 @@ Refer to [this section](#the-command-option).
 #### Examples
 
 This is an example of a possible use case in a vimrc:
+
 ```vim
 function! s:enable_git_plugins() abort
     if system('git rev-parse --is-inside-work-tree') =~# '\m\C^true'
@@ -239,65 +227,82 @@ autocmd! BufReadPre * call s:enable_git_plugins()
 And another:
 
 ```vim
-autocmd! FileType c,h,cpp,hpp,cc,objc call vivid#enable('vim-clang-format', 'vim-cpp-enhanced-highlight')
+Plugin 'leafgarland/typescript-vim'
+Plugin 'Quramy/tsuquyomi'
+
+autocmd! FileType typescript call vivid#enable('typescript-vim', 'tsuquyomi')
+autocmd! BufRead,BufNewFile *.ts setlocal filetype=typescript
 ```
 
 ---
 
 ### Check Plugin Status
 
-Vivid allows you to write complex scripts in your `$MYVIMRC`, one of the
-features it provides is checking whether a plugin is enabled or not. The simple
-feature opens many possibilities, such as commands are mapped when the plugin is
-enabled, or a different config and plugins in [Neovim] than in Vim when using
-the same configuration file.
+Some vim plugins set a `g:plugin_name_loaded` variable to allow the user to
+check if a particular plugin is enabled. The problem here is that not all plugin
+author's add that in, and even if they did, you would still have to spend some
+time determining what they actually named that variable.
 
-This is a much needed feature as not all plugins set the `g:loaded_plugin_name`
-variable, Vivid does set this variable: `g:loaded_vivid` so that you can check
-if Vivid is enabled.
+To provide a simple solution to this problem Vivid allows you to ask it whether
+it has enabled a particular plugin, through the `vivid#enabled` function.
 
-The function is `vivid#enabled('plugin-name-here')`, and it takes only one
-argument, the name of the plugin to check the status of.
-
-Outputs from this function are as follows:
-* `0` : Disabled or not added for Vivid to manage
+The function outputs a boolean value which represents:
+* `0` : Disabled or not managed
 * `1` : Enabled
 
-Example of plugin status checking in a vimrc
+Example use case of configuring the git commit window:
 
 ```vim
-" Add Git branch to Vim statusline if vim-fugitive is on and
-" is in a git controlled repo to avoid any errors
-function! GitBranch() abort
-    if vivid#enabled('vim-fugitive') && fugitive#head() != ''
-        return '  ' . fugitive#head() . ' '
-    else | return ''
+function! s:configure_committia() abort
+    if vivid#enabled('committia.vim') &&
+                \ expand('%:t') =~# '\m\C__committia_\(diff\|status\)__'
+        setlocal nocursorline colorcolumn=
     endif
 endfunction
-set statusline=%#LineNr#%{GitBranch()}   " Git branch name
+
+autocmd BufReadPre COMMIT_EDITMSG call vivid#enable('committia.vim')
+autocmd FileType diff,gitcommit call <SID>configure_committia()
 ```
 
+---
 
 ### Cleaning Plugins
 
-<!-- TODO -->
+Like all good plugin managers, Vivid is able to clean up unused plugins from the
+plugin directory (where Vivid is stored).
+
+
+##### The `PluginClean` Command
+
+```vim
+" Remove all unmanaged plugins
+:PluginClean
+
+" Remove specified managed plugins: vim-fugitive and committia
+:PluginClean vim-fugitive committia.vim
+```
+
+##### The `vivid#clean` Function
+
+```vim
+" Remove all unmanaged plugins
+call vivid#clean()
+
+" Remove specified managed plugins: vim-fugitive and committia
+call vivid#clean('vim-fugitive' 'committia.vim')
+```
+
 
 #### Fixing Broken Plugins
 
-<!-- Sometimes a plugin may break, sometimes due user modding of code or a -->
-<!-- broken Git history. To fix this problem see the plugin cleaning section -->
-<!-- of this document. -->
+Occasionally a plugin may not be able to be updated (this is usually caused by
+the user. If this happens to you, there is no reason to worry, it can be easily
+fixed by simply running `PluginClean <plugin-name>`. To reinstall the plugin,
+either wait for Vivid to automatically do it or force it to install it manually.
 
+---
 
 ### Error Messages
 
 Vivid uses the `:messages` window to store logs and error messages, however only
 messages from the current session can be viewed from it.
-
-
-<!-- Links -->
-[Vivid]:https://github.com/axvr/Vivid.vim
-[Vim]:http://www.vim.org
-[Neovim]:https://neovim.io
-[Vivid's origins]:https://github.com/axvr/Vivid-Legacy.vim
-[Vundle]:https://github.com/VundleVim/Vundle.vim
