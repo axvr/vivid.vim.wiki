@@ -75,7 +75,7 @@ This option allows the user to easily define specific commands which will enable
 a plugin. This is very useful when there is a specific command that a plugin
 uses, and you would like the plugin to only be enabled when that command is run.
 
-This option accepts either a string or a list of strings.
+This option accepts a list of strings.
 
 ```vim
 Plugin 'mbbill/undotree', { 'command': ['UndotreeToggle', 'UndotreeShow'] }
@@ -296,7 +296,7 @@ call vivid#clean('vim-fugitive' 'committia.vim')
 #### Fixing Broken Plugins
 
 Occasionally a plugin may not be able to be updated (this is usually caused by
-the user. If this happens to you, there is no reason to worry, it can be easily
+the user). If this happens to you, there is no reason to worry, it can be easily
 fixed by simply running `PluginClean <plugin-name>`. To reinstall the plugin,
 either wait for Vivid to automatically do it or force it to install it manually.
 
