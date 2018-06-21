@@ -253,6 +253,8 @@ The function outputs a boolean value which represents:
 Example use case of configuring the git commit window:
 
 ```vim
+Plugin 'rhysd/committia.vim'
+
 function! s:configure_committia() abort
     if vivid#enabled('committia.vim') &&
                 \ expand('%:t') =~# '\m\C__committia_\(diff\|status\)__'
@@ -297,8 +299,8 @@ call vivid#clean('vim-fugitive' 'committia.vim')
 
 Occasionally a plugin may not be able to be updated (this is usually caused by
 the user). If this happens to you, there is no reason to worry, it can be easily
-fixed by simply running `PluginClean <plugin-name>`. To reinstall the plugin,
-either wait for Vivid to automatically do it or force it to install it manually.
+fixed by removing the plugin (using `PluginClean` or `vivid#clean`) then
+reinstalling it.
 
 ---
 
