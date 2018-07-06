@@ -50,6 +50,7 @@ default behaviour for that particular plugin. These options are:
 * `'name'`
 * `'enabled'`
 * `'command'`
+* `'depth'`
 
 ##### The `'name'` Option
 
@@ -84,6 +85,18 @@ Plugin 'mbbill/undotree', { 'command': ['UndotreeToggle', 'UndotreeShow'] }
 In the above example running any of `UndotreeToggle`, `UndotreeShow` or
 `UndotreeFocus`, will enable the `mbbill/undotree` plugin then will execute the
 command again, so that the undo tree is displayed.
+
+##### The `'depth'` Option
+
+This option allows you to set how much of the commit history is retrieved when
+installing and updating plugins. By default Vivid uses a git fetch depth of 1 to
+optimise install and update times, and reduce the size of the installed plugin.
+
+This option accepts an integer.
+
+```vim
+Plugin 'tpope/vim-fugitive', { 'depth': 5 }
+```
 
 
 #### Default Plugin Naming
