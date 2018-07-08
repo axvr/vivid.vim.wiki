@@ -50,7 +50,7 @@ default behaviour for that particular plugin. These options are:
 * `'name'`
 * `'enabled'`
 * `'command'`
-* `'depth'`
+<!-- * `'depth'` -->
 
 ##### The `'name'` Option
 
@@ -86,6 +86,7 @@ In the above example running any of `UndotreeToggle`, `UndotreeShow` or
 `UndotreeFocus`, will enable the `mbbill/undotree` plugin then will execute the
 command again, so that the undo tree is displayed.
 
+<!-- Idea abandoned, it caused too many issues
 ##### The `'depth'` Option
 
 This option allows you to set how much of the commit history is retrieved when
@@ -97,6 +98,7 @@ This option accepts an integer.
 ```vim
 Plugin 'tpope/vim-fugitive', { 'depth': 5 }
 ```
+-->
 
 
 #### Default Plugin Naming
