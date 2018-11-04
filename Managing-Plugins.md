@@ -82,9 +82,9 @@ This option accepts a list of strings.
 Plugin 'mbbill/undotree', { 'command': ['UndotreeToggle', 'UndotreeShow'] }
 ```
 
-In the above example running any of `UndotreeToggle`, `UndotreeShow` or
-`UndotreeFocus`, will enable the `mbbill/undotree` plugin then will execute the
-command again, so that the undo tree is displayed.
+In the above example running either of `UndotreeToggle` or `UndotreeShow`, will
+enable the `mbbill/undotree` plugin then will execute the command again, so
+that the undo tree is displayed.
 
 <!-- Idea abandoned, it caused too many issues
 ##### The `'depth'` Option
