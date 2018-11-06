@@ -35,7 +35,7 @@ Here are only some of the many reasons to use Vivid over any of the other plugin
 managers currently available for Vim.
 
 
-#### Size
+#### Tiny size
 
 One major goal of Vivid is to be as minimal as possible while still providing
 all the necessary features required of a plugin manager. It strives to follow
