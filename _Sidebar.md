@@ -1,9 +1,5 @@
 * [Home](Home)
 * [FAQ](FAQ)
-
-
-**Plugin Management**
-
 * [Installing Vivid](Installing-Vivid)
     * [Dependencies](Installing-Vivid#required-dependencies)
     * [How to install Vivid](Installing-Vivid#how-to-install-vivid)
@@ -16,13 +12,3 @@
     * [Check Plugin Status](Managing-Plugins#check-plugin-status)
     * [Cleaning Plugins](Managing-Plugins#cleaning-plugins)
     * [Error Messages](Managing-Plugins#error-messages)
-
-
-**Vivid Layer Framework**
-
-* [*Vivid Layer Framework*]()
-
-
-**Vivid Extensions**
-
-* [Vivid Extensions]()
